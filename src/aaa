@@ -1,0 +1,3 @@
+  await prisma.candidate.createMany({
+    data: candidates,
+  });
